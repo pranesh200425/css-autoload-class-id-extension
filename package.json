@@ -1,0 +1,103 @@
+{
+  "name": "css-class-id-generator",
+  "displayName": "CSS Class & ID Generator",
+  "description": "Generate CSS files and VS Code snippets from HTML classes and IDs automatically",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Snippets",
+    "Other"
+  ],
+  "keywords": [
+    "css",
+    "html",
+    "snippets",
+    "generator",
+    "classes",
+    "ids",
+    "autocomplete"
+  ],
+  "publisher": "PraneshD",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/css-class-id-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/css-class-id-generator/issues"
+  },
+  "homepage": "https://github.com/your-username/css-class-id-generator#readme",
+  "main": "./extension.js",
+  "activationEvents": [
+    "onCommand:css-generator.generateCSS",
+    "onCommand:css-generator.generateSnippets",
+    "onCommand:css-generator.installSnippets"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "css-generator.generateCSS",
+        "title": "Generate CSS from HTML",
+        "category": "CSS Generator"
+      },
+      {
+        "command": "css-generator.generateSnippets",
+        "title": "Generate VS Code Snippets",
+        "category": "CSS Generator"
+      },
+      {
+        "command": "css-generator.installSnippets",
+        "title": "Install Snippets to VS Code",
+        "category": "CSS Generator"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "css-generator.generateCSS",
+          "when": "resourceExtname == .html",
+          "group": "navigation"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "CSS Generator",
+      "properties": {
+        "cssGenerator.outputCSS": {
+          "type": "string",
+          "default": "styles.css",
+          "description": "Default output CSS filename"
+        },
+        "cssGenerator.generateSnippets": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically generate VS Code snippets"
+        },
+        "cssGenerator.installSnippets": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically install snippets to VS Code"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "node ./test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.60.0",
+    "@types/node": "^16.0.0",
+    "eslint": "^8.0.0"
+  },
+  "dependencies": {},
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#C80000",
+    "theme": "dark"
+  },
+  "markdown": "github"
+}

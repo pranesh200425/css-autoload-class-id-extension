@@ -1,0 +1,302 @@
+/*
+ * CSS file generated from HTML classes and IDs
+ * Generated for: sample.html
+ * Total classes: 23
+ * Total IDs: 4
+ */
+
+/* CSS Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+
+/* Class Styles */
+/* Autocompletion suggestions for classes: */
+/* .card */
+/* .card-text */
+/* .card-title */
+/* .container */
+/* .content */
+/* .copyright */
+/* .footer */
+/* .header */
+/* .highlight */
+/* .idhu-oru-class */
+/* .idhu-oru-joke */
+/* .nav-item */
+/* .nav-link */
+/* .nav-list */
+/* .navigation */
+/* .section */
+/* .section-title */
+/* .service-description */
+/* .service-grid */
+/* .service-item */
+/* .service-title */
+/* .text */
+/* .title */
+
+.card {
+    /* TODO: Add styles for card */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.card-text {
+    /* TODO: Add styles for card-text */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.card-title {
+    /* TODO: Add styles for card-title */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.container {
+    /* TODO: Add styles for container */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.content {
+    /* TODO: Add styles for content */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.copyright {
+    /* TODO: Add styles for copyright */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.footer {
+    /* TODO: Add styles for footer */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.header {
+    /* TODO: Add styles for header */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.highlight {
+    /* TODO: Add styles for highlight */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.idhu-oru-class {
+    /* TODO: Add styles for idhu-oru-class */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.idhu-oru-joke {
+    /* TODO: Add styles for idhu-oru-joke */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.nav-item {
+    /* TODO: Add styles for nav-item */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.nav-link {
+    /* TODO: Add styles for nav-link */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.nav-list {
+    /* TODO: Add styles for nav-list */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.navigation {
+    /* TODO: Add styles for navigation */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.section {
+    /* TODO: Add styles for section */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.section-title {
+    /* TODO: Add styles for section-title */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.service-description {
+    /* TODO: Add styles for service-description */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.service-grid {
+    /* TODO: Add styles for service-grid */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.service-item {
+    /* TODO: Add styles for service-item */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.service-title {
+    /* TODO: Add styles for service-title */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.text {
+    /* TODO: Add styles for text */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+.title {
+    /* TODO: Add styles for title */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+/* ID Styles */
+/* Autocompletion suggestions for IDs: */
+/* #main-container */
+/* #main-content */
+/* #page-footer */
+/* #page-header */
+
+#main-container {
+    /* TODO: Add styles for main-container */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+#main-content {
+    /* TODO: Add styles for main-content */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+#page-footer {
+    /* TODO: Add styles for page-footer */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+#page-header {
+    /* TODO: Add styles for page-header */
+    /* Example: */
+    /* display: block; */
+    /* padding: 10px; */
+    /* margin: 5px; */
+}
+
+/* Responsive Design Helpers */
+@media (max-width: 768px) {
+    /* Mobile styles */
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    /* Tablet styles */
+}
+
+@media (min-width: 1025px) {
+    /* Desktop styles */
+}
+
+/* Utility Classes */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.hidden { display: none; }
+.visible { display: block; }
+
+.clearfix::after {
+    content: '';
+    display: table;
+    clear: both;
+}

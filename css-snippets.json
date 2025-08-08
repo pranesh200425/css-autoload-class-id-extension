@@ -1,0 +1,309 @@
+{
+  "CSS Classes and IDs": {
+    "scope": "css",
+    "prefix": "html-classes",
+    "body": [
+      "/* Available classes from HTML: */",
+      "/* .card */",
+      "/* .card-text */",
+      "/* .card-title */",
+      "/* .container */",
+      "/* .content */",
+      "/* .copyright */",
+      "/* .footer */",
+      "/* .header */",
+      "/* .highlight */",
+      "/* .idhu-oru-class */",
+      "/* .idhu-oru-joke */",
+      "/* .nav-item */",
+      "/* .nav-link */",
+      "/* .nav-list */",
+      "/* .navigation */",
+      "/* .section */",
+      "/* .section-title */",
+      "/* .service-description */",
+      "/* .service-grid */",
+      "/* .service-item */",
+      "/* .service-title */",
+      "/* .text */",
+      "/* .title */",
+      "",
+      "/* Available IDs from HTML: */",
+      "/* #main-container */",
+      "/* #main-content */",
+      "/* #page-footer */",
+      "/* #page-header */"
+    ],
+    "description": "Show all classes and IDs from HTML file"
+  },
+  "CSS Class - card": {
+    "scope": "css",
+    "prefix": ".card",
+    "body": [
+      ".card {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for card"
+  },
+  "CSS Class - card-text": {
+    "scope": "css",
+    "prefix": ".card-text",
+    "body": [
+      ".card-text {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for card-text"
+  },
+  "CSS Class - card-title": {
+    "scope": "css",
+    "prefix": ".card-title",
+    "body": [
+      ".card-title {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for card-title"
+  },
+  "CSS Class - container": {
+    "scope": "css",
+    "prefix": ".container",
+    "body": [
+      ".container {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for container"
+  },
+  "CSS Class - content": {
+    "scope": "css",
+    "prefix": ".content",
+    "body": [
+      ".content {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for content"
+  },
+  "CSS Class - copyright": {
+    "scope": "css",
+    "prefix": ".copyright",
+    "body": [
+      ".copyright {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for copyright"
+  },
+  "CSS Class - footer": {
+    "scope": "css",
+    "prefix": ".footer",
+    "body": [
+      ".footer {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for footer"
+  },
+  "CSS Class - header": {
+    "scope": "css",
+    "prefix": ".header",
+    "body": [
+      ".header {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for header"
+  },
+  "CSS Class - highlight": {
+    "scope": "css",
+    "prefix": ".highlight",
+    "body": [
+      ".highlight {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for highlight"
+  },
+  "CSS Class - idhu-oru-class": {
+    "scope": "css",
+    "prefix": ".idhu-oru-class",
+    "body": [
+      ".idhu-oru-class {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for idhu-oru-class"
+  },
+  "CSS Class - idhu-oru-joke": {
+    "scope": "css",
+    "prefix": ".idhu-oru-joke",
+    "body": [
+      ".idhu-oru-joke {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for idhu-oru-joke"
+  },
+  "CSS Class - nav-item": {
+    "scope": "css",
+    "prefix": ".nav-item",
+    "body": [
+      ".nav-item {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for nav-item"
+  },
+  "CSS Class - nav-link": {
+    "scope": "css",
+    "prefix": ".nav-link",
+    "body": [
+      ".nav-link {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for nav-link"
+  },
+  "CSS Class - nav-list": {
+    "scope": "css",
+    "prefix": ".nav-list",
+    "body": [
+      ".nav-list {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for nav-list"
+  },
+  "CSS Class - navigation": {
+    "scope": "css",
+    "prefix": ".navigation",
+    "body": [
+      ".navigation {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for navigation"
+  },
+  "CSS Class - section": {
+    "scope": "css",
+    "prefix": ".section",
+    "body": [
+      ".section {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for section"
+  },
+  "CSS Class - section-title": {
+    "scope": "css",
+    "prefix": ".section-title",
+    "body": [
+      ".section-title {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for section-title"
+  },
+  "CSS Class - service-description": {
+    "scope": "css",
+    "prefix": ".service-description",
+    "body": [
+      ".service-description {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for service-description"
+  },
+  "CSS Class - service-grid": {
+    "scope": "css",
+    "prefix": ".service-grid",
+    "body": [
+      ".service-grid {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for service-grid"
+  },
+  "CSS Class - service-item": {
+    "scope": "css",
+    "prefix": ".service-item",
+    "body": [
+      ".service-item {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for service-item"
+  },
+  "CSS Class - service-title": {
+    "scope": "css",
+    "prefix": ".service-title",
+    "body": [
+      ".service-title {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for service-title"
+  },
+  "CSS Class - text": {
+    "scope": "css",
+    "prefix": ".text",
+    "body": [
+      ".text {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for text"
+  },
+  "CSS Class - title": {
+    "scope": "css",
+    "prefix": ".title",
+    "body": [
+      ".title {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS class selector for title"
+  },
+  "CSS ID - main-container": {
+    "scope": "css",
+    "prefix": "#main-container",
+    "body": [
+      "#main-container {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS ID selector for main-container"
+  },
+  "CSS ID - main-content": {
+    "scope": "css",
+    "prefix": "#main-content",
+    "body": [
+      "#main-content {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS ID selector for main-content"
+  },
+  "CSS ID - page-footer": {
+    "scope": "css",
+    "prefix": "#page-footer",
+    "body": [
+      "#page-footer {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS ID selector for page-footer"
+  },
+  "CSS ID - page-header": {
+    "scope": "css",
+    "prefix": "#page-header",
+    "body": [
+      "#page-header {",
+      "    $1",
+      "}"
+    ],
+    "description": "CSS ID selector for page-header"
+  }
+}
